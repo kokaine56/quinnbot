@@ -51,7 +51,7 @@ async def help_command(update: Update, context: ContextTypes.DEFAULT_TYPE):
     await update.message.reply_text(help_text, parse_mode='Markdown')
 
 async def start(update: Update, context: ContextTypes.DEFAULT_TYPE):
-    welcome_text = "♦️ **Hiyah, puddin'!** ♦️\n\nI'm **Harley Quinn**! Send me a message and I'll toss it to the bosses! 🃏"
+    welcome_text = "♦️ **Hiyah, puddin'!** ♦️\n\nI'm **Harley Quinn**! Send me a message and I'll toss it to my boss! 🃏"
     await update.message.reply_text(welcome_text, parse_mode='Markdown')
 
 def get_admin_keyboard(user_id):
@@ -123,7 +123,7 @@ async def handle_user_message(update: Update, context: ContextTypes.DEFAULT_TYPE
             'is_media': bool(not update.message.text)
         }
 
-        conf_msg = await update.message.reply_text("🚀 **Sent!** The bosses are lookin' at it now! ♦️", parse_mode='Markdown')
+        conf_msg = await update.message.reply_text("🚀 **Sent!** My boss is lookin' at it now! ♦️", parse_mode='Markdown')
         async def delete_msg(chat_id, msg_id):
             await asyncio.sleep(5)
             try: await context.bot.delete_message(chat_id, msg_id)
